@@ -44,7 +44,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <link rel="stylesheet" href="/css/styles.css?v=6">
+  <link rel="stylesheet" href="/css/styles.css?v=8">
   <link rel="icon" href="/images/logo.png" type="image/png">
   <link rel="preconnect" href="https://XMDO29FL1L-dsn.algolia.net" crossorigin />
   <!-- DocSearch CSS -->
@@ -369,7 +369,7 @@
         <div class="row justify-content-center">
           <div class="col-lg-8 text-center intro-text">
             <p>私は長年、複雑な概念を一般の読者にわかりやすく伝えることを軸にキャリアを築いてきました。講師、ジャーナリスト、テクニカルライターとして、一度読めば理解できるコンテンツを作っています。</p>
-            <p>このポートフォリオには、各分野のサンプルをまとめています。記事、ユーザーマニュアル、API リファレンス、UX ライティングです。どれも Swagger と Postman で作り、開発の流れが明確に伝わるようにしました。</p>
+            <p>このポートフォリオは二つの領域を扱います。CAD 図面と回路図から作るハードウェアのマニュアルと、API、SDK、CLI、MCP サーバー向けの開発者ドキュメントです。ソフトウェアのドキュメントは<a class="link-light" href="/software/ja/docs/intro">ソフトウェアセクション</a>にまとめてあり、UX ライティングのサンプルと公開記事も並んでいます。</p>
           </div>
         </div>
       </div>
@@ -479,6 +479,23 @@
           </div>
         </div>
 
+        <!-- Frost-Free Warming and Cooling Drawer card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf"
+            aria-label="「霜なし暖房・冷房引き出し」のサンプルを開く">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="霜取り不要の温冷兼用引き出し"
+                  src="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf" class="rounded"
+                  loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">霜取り不要の温冷兼用引き出し</h3>
+              <p class="card-text text-black">業界初となる温冷兼用引き出しのマニュアルを、構想から発売までゼロから書き上げました。温度管理、安息日モード、設置方法を扱っています。</p>
+            </div>
+          </div>
+        </div>
+
         <!-- Vaccine Refrigerator User Manual card -->
         <div class="col-md-4">
           <div class="card h-100 text-center sample-card" tabindex="0"
@@ -492,6 +509,40 @@
               </div>
               <h3 class="card-title fw-bold text-black">ワクチン用冷蔵庫の取扱説明書</h3>
               <p class="card-text text-black">ワクチン冷蔵庫のマニュアルを執筆しました。温度管理とアラームを扱い、疾病予防管理センター（CDC）の低温保管規則も説明しています。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education in the Dominican Republic card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+            aria-label="ドミニカ共和国における教育の記事を開く">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="ドミニカ共和国における教育"
+                  src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                  class="rounded" loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">ドミニカ共和国における教育</h3>
+              <p class="card-text text-black">ドミニカ共和国の学校について記事を執筆しました。国連の開発目標を扱う連載の一本です。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breast Milk Freezer User Manual card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf"
+            aria-label="「母乳用冷凍庫」ユーザーマニュアルを開く">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="母乳冷凍庫の取扱説明書"
+                  src="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf" class="rounded"
+                  loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">母乳冷凍庫の取扱説明書</h3>
+              <p class="card-text text-black">病院で母乳を保管する冷凍庫のマニュアルを執筆しました。安全性、設置、温度管理を扱っています。</p>
             </div>
           </div>
         </div>
@@ -538,57 +589,6 @@
               </div>
               <h3 class="card-title fw-bold text-black">Recordkeeping</h3>
               <p class="card-text text-black">レコードコレクションを整理するサイトを制作しました。HTML、Bootstrap、JavaScript で構築しています。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Education in the Dominican Republic card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-            aria-label="ドミニカ共和国における教育の記事を開く">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="ドミニカ共和国における教育"
-                  src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">ドミニカ共和国における教育</h3>
-              <p class="card-text text-black">ドミニカ共和国の学校について記事を執筆しました。国連の開発目標を扱う連載の一本です。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Breast Milk Freezer User Manual card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf"
-            aria-label="「母乳用冷凍庫」ユーザーマニュアルを開く">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="母乳冷凍庫の取扱説明書"
-                  src="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf" class="rounded"
-                  loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">母乳冷凍庫の取扱説明書</h3>
-              <p class="card-text text-black">病院で母乳を保管する冷凍庫のマニュアルを執筆しました。安全性、設置、温度管理を扱っています。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Frost-Free Warming and Cooling Drawer card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf"
-            aria-label="「霜なし暖房・冷房引き出し」のサンプルを開く">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="霜取り不要の温冷兼用引き出し"
-                  src="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf" class="rounded"
-                  loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">霜取り不要の温冷兼用引き出し</h3>
-              <p class="card-text text-black">保温・保冷ドロワーのマニュアルを執筆しました。温度管理、安息日モード、設置方法を扱っています。</p>
             </div>
           </div>
         </div>

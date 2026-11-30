@@ -160,6 +160,12 @@ function transform(source, locale) {
   // The copy control sits between the h1 and the index; keep it first.
   const control = html.slice(at).match(/^\s*<div class="page-llm-actions">[\s\S]*?<\/div>/);
   if (control) at += control[0].length;
+  // The hero intro stays beside the title. The index follows it, so the page
+  // opens on the title and summary instead of a wall of links.
+  const intro = html
+    .slice(at)
+    .match(/^\s*<div class="row justify-content-center">\s*<div class="col-lg-8 text-center intro-text text-white">[\s\S]*?<\/div>\s*<\/div>/);
+  if (intro) at += intro[0].length;
   const index = buildIndex(html, locale, eol);
   return html.slice(0, at) + eol + index + html.slice(at);
 }

@@ -41,7 +41,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <link rel="stylesheet" href="/css/styles.css?v=6">
+  <link rel="stylesheet" href="/css/styles.css?v=8">
   <link rel="icon" href="/images/logo.png" type="image/png">
   <link rel="preconnect" href="https://XMDO29FL1L-dsn.algolia.net" crossorigin />
   <!-- DocSearch CSS -->
@@ -364,7 +364,7 @@
         <div class="row justify-content-center">
           <div class="col-lg-8 text-center intro-text">
             <p>多年来，我把职业重心放在一个目标上：让复杂概念对普通读者变得清晰。作为讲师、记者和技术撰稿人，我写的内容读一遍就能明白。</p>
-            <p>本作品集汇集了各领域的样本：文章、用户手册、API 参考和 UX 文案。每个样本都用 Swagger 和 Postman 制作，以呈现清晰的开发流程。</p>
+            <p>本作品集涵盖两个方向：基于 CAD 图纸和原理图编写的硬件手册，以及面向 API、SDK、CLI 和 MCP 服务器的开发者文档。软件文档放在<a class="link-light" href="/software/zh/docs/intro">软件专区</a>，旁边是 UX 文案样本和已发表的文章。</p>
           </div>
         </div>
       </div>
@@ -474,6 +474,23 @@
           </div>
         </div>
 
+        <!-- Frost-Free Warming and Cooling Drawer card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf"
+            aria-label="打开无霜保温冷藏抽屉样本">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="无霜保温冷藏抽屉"
+                  src="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf" class="rounded"
+                  loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">无霜保温冷藏抽屉</h3>
+              <p class="card-text text-black">从零到一编写了冷暖抽屉的用户手册，这是同类产品中的首创，覆盖从概念到发布的全程。手册涵盖温度控制、安息日模式和安装。</p>
+            </div>
+          </div>
+        </div>
+
         <!-- Vaccine Refrigerator User Manual card -->
         <div class="col-md-4">
           <div class="card h-100 text-center sample-card" tabindex="0"
@@ -487,6 +504,40 @@
               </div>
               <h3 class="card-title fw-bold text-black">疫苗冷藏箱用户手册</h3>
               <p class="card-text text-black">为疫苗冷藏柜编写手册，涵盖温度检查与报警，并说明美国疾病控制与预防中心（CDC）的冷藏要求。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education in the Dominican Republic card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+            aria-label="打开多米尼加共和国教育文章">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="多米尼加共和国的教育"
+                  src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                  class="rounded" loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">多米尼加共和国的教育</h3>
+              <p class="card-text text-black">撰写了关于多米尼加共和国学校的文章，属于联合国发展目标系列。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breast Milk Freezer User Manual card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf"
+            aria-label="打开母乳冷冻箱用户手册">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="母乳冷冻箱用户手册"
+                  src="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf" class="rounded"
+                  loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">母乳冷冻箱用户手册</h3>
+              <p class="card-text text-black">为医院储存母乳的冷柜编写手册，涵盖安全、安装和温度控制。</p>
             </div>
           </div>
         </div>
@@ -533,57 +584,6 @@
               </div>
               <h3 class="card-title fw-bold text-black">Recordkeeping</h3>
               <p class="card-text text-black">搭建了一个整理黑胶唱片收藏的网站，使用 HTML、Bootstrap 和 JavaScript。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Education in the Dominican Republic card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-            aria-label="打开多米尼加共和国教育文章">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="多米尼加共和国的教育"
-                  src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">多米尼加共和国的教育</h3>
-              <p class="card-text text-black">撰写了关于多米尼加共和国学校的文章，属于联合国发展目标系列。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Breast Milk Freezer User Manual card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf"
-            aria-label="打开母乳冷冻箱用户手册">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="母乳冷冻箱用户手册"
-                  src="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf" class="rounded"
-                  loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">母乳冷冻箱用户手册</h3>
-              <p class="card-text text-black">为医院储存母乳的冷柜编写手册，涵盖安全、安装和温度控制。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Frost-Free Warming and Cooling Drawer card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf"
-            aria-label="打开无霜保温冷藏抽屉样本">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="无霜保温冷藏抽屉"
-                  src="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf" class="rounded"
-                  loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">无霜保温冷藏抽屉</h3>
-              <p class="card-text text-black">为保温保冷抽屉编写手册，涵盖温度控制、安息日模式和安装。</p>
             </div>
           </div>
         </div>

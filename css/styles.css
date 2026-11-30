@@ -1627,14 +1627,33 @@ html[dir="rtl"] .mobile-nav-icon {
    Below 768px the panels collapse as usual. Above it, d-md-block keeps every
    panel visible, so the grid shows without depending on the toggle class. */
 @media (min-width: 768px) {
+  /* Desktop drops the accordion's navy box and white text. The earlier
+     desktop layout was plain headings and lists on the tan section. */
+  #skills .accordion {
+    --bs-accordion-bg: transparent;
+    --bs-accordion-btn-bg: transparent;
+    --bs-accordion-active-bg: transparent;
+    --bs-accordion-color: #1f3850;
+    --bs-accordion-btn-color: #1f3850;
+    --bs-accordion-active-color: #1f3850;
+    --bs-accordion-border-color: transparent;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
+    align-items: start;
+  }
+
   #skills .accordion-item {
     border: 0;
+    background: transparent;
   }
 
   #skills .accordion-button {
     background: transparent;
+    color: #1f3850;
     box-shadow: none;
-    padding-left: 0;
+    padding: .25rem 0 .5rem;
     font-size: 1.25rem;
     pointer-events: none;
   }
@@ -1645,19 +1664,17 @@ html[dir="rtl"] .mobile-nav-icon {
 
   #skills .accordion-body {
     padding: 0;
+    color: inherit;
   }
 
   /* Five groups land as 2 + 2 + 1, with the last spanning both columns. */
-  #skills .accordion {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 2rem;
-    row-gap: 0.5rem;
-    align-items: start;
-  }
-
   #skills .accordion-item:last-child {
     grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  #skills .accordion-item:last-child .accordion-button {
+    justify-content: center;
     text-align: center;
   }
 
@@ -1667,8 +1684,11 @@ html[dir="rtl"] .mobile-nav-icon {
   }
 }
 
-/* Copy page as Markdown */
-.page-llm-actions { display: flex; gap: .75rem; align-items: center; margin: 0 0 1.5rem; }
+/* Copy page as Markdown: kept in the HTML for crawlers, hidden from view. */
+.page-llm-actions { display: none; }
+
+/* Project index: machine-readable page context, kept in the HTML and hidden. */
+#project-index { display: none; }
 
 .page-llm-actions button { font-size: .875rem; font-weight: 600; padding: .35rem .85rem; border: 1px solid #e8c47c; border-radius: .4rem; background: transparent; color: #e8c47c; transition: background-color .2s ease, color .2s ease; }
 .page-llm-actions button:hover, .page-llm-actions button:focus-visible { background: #e8c47c; color: #1f3850; outline: 2px solid #ffffff; outline-offset: 2px; }
