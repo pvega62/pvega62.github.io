@@ -13,9 +13,6 @@
     <loc>https://pvega62.github.io/Pedro%20Vega%20Resume.pdf</loc>
   </url>
   <url>
-    <loc>https://pvega62.github.io/search</loc>
-  </url>
-  <url>
     <loc>https://pvega62.github.io/technical-writing-hardware</loc>
   </url>
   <url>
@@ -29,9 +26,6 @@
   </url>
   <url>
     <loc>https://pvega62.github.io/es/articles</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/es/search</loc>
   </url>
   <url>
     <loc>https://pvega62.github.io/es/technical-writing-hardware</loc>
@@ -49,9 +43,6 @@
     <loc>https://pvega62.github.io/fr/articles</loc>
   </url>
   <url>
-    <loc>https://pvega62.github.io/fr/search</loc>
-  </url>
-  <url>
     <loc>https://pvega62.github.io/fr/technical-writing-hardware</loc>
   </url>
   <url>
@@ -65,9 +56,6 @@
   </url>
   <url>
     <loc>https://pvega62.github.io/ar/articles</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/ar/search</loc>
   </url>
   <url>
     <loc>https://pvega62.github.io/ar/technical-writing-hardware</loc>
@@ -85,9 +73,6 @@
     <loc>https://pvega62.github.io/zh/articles</loc>
   </url>
   <url>
-    <loc>https://pvega62.github.io/zh/search</loc>
-  </url>
-  <url>
     <loc>https://pvega62.github.io/zh/technical-writing-hardware</loc>
   </url>
   <url>
@@ -103,9 +88,6 @@
     <loc>https://pvega62.github.io/ja/articles</loc>
   </url>
   <url>
-    <loc>https://pvega62.github.io/ja/search</loc>
-  </url>
-  <url>
     <loc>https://pvega62.github.io/ja/technical-writing-hardware</loc>
   </url>
   <url>
@@ -119,9 +101,6 @@
   </url>
   <url>
     <loc>https://pvega62.github.io/hi/articles</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/hi/search</loc>
   </url>
   <url>
     <loc>https://pvega62.github.io/hi/technical-writing-hardware</loc>
@@ -163,6 +142,9 @@
     <loc>https://pvega62.github.io/samples/technical-writing/hardware/ada-conversion-ADRD18H34.pdf</loc>
   </url>
   <url>
+    <loc>https://pvega62.github.io/samples/technical-writing/hardware/ada-conversion-guide</loc>
+  </url>
+  <url>
     <loc>https://pvega62.github.io/samples/technical-writing/hardware/ada-range-hood-manual.pdf</loc>
   </url>
   <url>
@@ -178,7 +160,7 @@
     <loc>https://pvega62.github.io/samples/technical-writing/hardware/innogear-aromatherapy-diffuser-manual.pdf</loc>
   </url>
   <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/pnr-Instructions.pdf</loc>
+    <loc>https://pvega62.github.io/samples/technical-writing/hardware/pnr-instructions.pdf</loc>
   </url>
   <url>
     <loc>https://pvega62.github.io/samples/technical-writing/hardware/remote-switch-installation-guide.pdf</loc>
@@ -191,33 +173,6 @@
   </url>
   <url>
     <loc>https://pvega62.github.io/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/acme-handle-installation-mock.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/acme-range-hood-mock.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/ada-conversion-CENA17H34.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/bat-pole-installation-guide-wayne.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/breast-milk-freezer-user-manual.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/frost-free-warming-and-cooling-drawer.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/pnr-instructions.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/remote-switch-installation-guide.pdf</loc>
-  </url>
-  <url>
-    <loc>https://pvega62.github.io/samples/technical-writing/hardware/acme_manuals/vaccine-refrigerator-user-manual.pdf</loc>
   </url>
   <url>
     <loc>https://pvega62.github.io/samples/ux-writing/hulk-hall-pass.pdf</loc>
