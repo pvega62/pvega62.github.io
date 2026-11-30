@@ -1,0 +1,45 @@
+# Pedro Vega — Technical Writer
+
+> Hardware manuals built from CAD drawings and schematics, plus developer documentation for APIs, SDKs, CLIs, and MCP servers. Published in seven languages.
+
+## Start here
+- [Portfolio home](https://pvega62.github.io/)
+- [Software documentation](https://pvega62.github.io/software/docs/intro)
+- [Hardware samples](https://pvega62.github.io/technical-writing-hardware)
+- [UX writing samples](https://pvega62.github.io/uxwriting)
+- [Articles](https://pvega62.github.io/articles)
+- [About](https://pvega62.github.io/aboutme)
+- [Resume](https://pvega62.github.io/Pedro%20Vega%20Resume.pdf)
+
+## Hardware documentation
+- [EQTemp Vaccine Refrigerator User Manual](https://pvega62.github.io/samples/technical-writing/hardware/vaccine-refrigerator-user-manual.pdf): Featured. Temperature monitoring and alarm logic for clinical storage.
+- [Frost-Free Warming and Cooling Drawer User Manual](https://pvega62.github.io/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf): Temperature control and Sabbath mode.
+- [Breast Milk Freezer User Manual](https://pvega62.github.io/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf): CDC-aligned storage and hazard warnings.
+- [Handle Installation Instruction Sheet](https://pvega62.github.io/samples/technical-writing/hardware/handle-installation-instructions-FFBF279SSX-H72.pdf): Handle installation for FFBF279SSX-H72.
+- [Instruction Manual for ADA-Compliant Range Hoods](https://pvega62.github.io/samples/technical-writing/hardware/SEH1536SSADA-User-Manual.pdf): Installation and compliance for ADA-compliant range hoods.
+- [InnoGear Aromatherapy Diffuser User Manual](https://pvega62.github.io/samples/technical-writing/hardware/innogear-aromatherapy-diffuser-manual.pdf): Rewrite of an ambiguous translation.
+- [Remote Switch Installation for ADA Compliant Wall Mounted Range Hoods](https://pvega62.github.io/samples/technical-writing/hardware/remote-switch-installation-guide.pdf): Remote switch installation for ADA wall-mounted range hoods.
+- [ADA Conversion (ADRD18H34)](https://pvega62.github.io/samples/technical-writing/hardware/ada-conversion-ADRD18H34.pdf): Removes the base to lower the refrigerator to 32 in for ADA-compliant counters.
+- [PNR Installation Instructions](https://pvega62.github.io/samples/technical-writing/hardware/pnr-instructions.pdf): Commercial kitchen equipment.
+- [Instant Wardrobe Changing Sliding Pole Installation Guide](https://pvega62.github.io/samples/technical-writing/hardware/bat-pole-project.pdf): Bonus installation guide.
+- [ADA conversion as a web page](https://pvega62.github.io/samples/technical-writing/hardware/ada-conversion-guide.html): Text version of the ADA card.
+- [Spanish editions](https://pvega62.github.io/technical-writing-hardware): 7 hardware manuals translated into Spanish.
+
+## UX writing
+- [Project index](https://pvega62.github.io/uxwriting#project-index): 15 case studies with copy, rationale, and outcome.
+- [Banking app onboarding](https://pvega62.github.io/uxwriting#banking-onboarding): 45/100/25-character limits.
+- [Error states](https://pvega62.github.io/uxwriting#error-unknown-cause): Unknown cause, crash recovery, expired card, rejected email, fake name.
+- [Content patterns](https://pvega62.github.io/uxwriting#ux-content-patterns): Reusable error, alert, and subscription copy.
+- [Classroom hall passes](https://pvega62.github.io/uxwriting#classroom-hall-passes): Spidey and Hulk print designs.
+
+## Articles
+- [10 published pieces](https://pvega62.github.io/articles) on technology, aid policy, and health.
+
+## Languages
+- [English](https://pvega62.github.io/)
+- [Español](https://pvega62.github.io/es/)
+- [Français](https://pvega62.github.io/fr/)
+- [العربية](https://pvega62.github.io/ar/)
+- [普通话](https://pvega62.github.io/zh/)
+- [日本語](https://pvega62.github.io/ja/)
+- [हिन्दी](https://pvega62.github.io/hi/)

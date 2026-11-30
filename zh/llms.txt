@@ -1,0 +1,21 @@
+# Pedro Vega — Technical Writer
+
+## 页面
+- [技术写作者。UX 写作者。内容设计者。](https://pvega62.github.io/zh/)
+- [关于我](https://pvega62.github.io/zh/aboutme)
+- [硬件技术写作](https://pvega62.github.io/zh/technical-writing-hardware)
+- [UX 写作与内容设计](https://pvega62.github.io/zh/uxwriting)
+- [文章](https://pvega62.github.io/zh/articles)
+
+## 示例
+- 示例 PDF 文件为英文。
+- [示例](https://pvega62.github.io/zh/technical-writing-hardware)
+
+## 语言
+- [English](https://pvega62.github.io/)
+- [Español](https://pvega62.github.io/es/)
+- [Français](https://pvega62.github.io/fr/)
+- [العربية](https://pvega62.github.io/ar/)
+- [普通话](https://pvega62.github.io/zh/)
+- [日本語](https://pvega62.github.io/ja/)
+- [हिन्दी](https://pvega62.github.io/hi/)

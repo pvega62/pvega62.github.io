@@ -1,0 +1,21 @@
+# Pedro Vega — Technical Writer
+
+## पृष्ठ
+- [तकनीकी लेखक। यूएक्स लेखक। सामग्री डिजाइनर।](https://pvega62.github.io/hi/)
+- [मेरे बारे में](https://pvega62.github.io/hi/aboutme)
+- [हार्डवेयर तकनीकी लेखन](https://pvega62.github.io/hi/technical-writing-hardware)
+- [यूएक्स राइटिंग और कंटेंट डिज़ाइन](https://pvega62.github.io/hi/uxwriting)
+- [लेख](https://pvega62.github.io/hi/articles)
+
+## नमूने
+- नमूना PDF अंग्रेज़ी में हैं।
+- [नमूने](https://pvega62.github.io/hi/technical-writing-hardware)
+
+## भाषाएँ
+- [English](https://pvega62.github.io/)
+- [Español](https://pvega62.github.io/es/)
+- [Français](https://pvega62.github.io/fr/)
+- [العربية](https://pvega62.github.io/ar/)
+- [普通话](https://pvega62.github.io/zh/)
+- [日本語](https://pvega62.github.io/ja/)
+- [हिन्दी](https://pvega62.github.io/hi/)

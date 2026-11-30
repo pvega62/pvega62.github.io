@@ -1,0 +1,21 @@
+# Pedro Vega — Technical Writer
+
+## Pages
+- [Rédacteur technique. Rédacteur UX. Concepteur de contenu.](https://pvega62.github.io/fr/)
+- [À propos de moi](https://pvega62.github.io/fr/aboutme)
+- [Hardware Technical Writing](https://pvega62.github.io/fr/technical-writing-hardware)
+- [Rédaction UX et conception de contenu](https://pvega62.github.io/fr/uxwriting)
+- [Articles](https://pvega62.github.io/fr/articles)
+
+## Exemples
+- Les PDF d’exemple sont en anglais.
+- [Exemples](https://pvega62.github.io/fr/technical-writing-hardware)
+
+## Langues
+- [English](https://pvega62.github.io/)
+- [Español](https://pvega62.github.io/es/)
+- [Français](https://pvega62.github.io/fr/)
+- [العربية](https://pvega62.github.io/ar/)
+- [普通话](https://pvega62.github.io/zh/)
+- [日本語](https://pvega62.github.io/ja/)
+- [हिन्दी](https://pvega62.github.io/hi/)

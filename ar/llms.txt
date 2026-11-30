@@ -1,0 +1,21 @@
+# Pedro Vega — Technical Writer
+
+## الصفحات
+- [كاتب تقني. كاتب تجربة المستخدم. مصمم محتوى.](https://pvega62.github.io/ar/)
+- [نبذة عني](https://pvega62.github.io/ar/aboutme)
+- [الكتابة التقنية للأجهزة](https://pvega62.github.io/ar/technical-writing-hardware)
+- [UX Writing &amp; Content Design](https://pvega62.github.io/ar/uxwriting)
+- [المقالات](https://pvega62.github.io/ar/articles)
+
+## النماذج
+- ملفات PDF النموذجية متوفرة بالإنجليزية.
+- [النماذج](https://pvega62.github.io/ar/technical-writing-hardware)
+
+## اللغات
+- [English](https://pvega62.github.io/)
+- [Español](https://pvega62.github.io/es/)
+- [Français](https://pvega62.github.io/fr/)
+- [العربية](https://pvega62.github.io/ar/)
+- [普通话](https://pvega62.github.io/zh/)
+- [日本語](https://pvega62.github.io/ja/)
+- [हिन्दी](https://pvega62.github.io/hi/)
