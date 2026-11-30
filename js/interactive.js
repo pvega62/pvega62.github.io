@@ -808,3 +808,32 @@
     initAllRows();
   }
 })();
+
+// Skills accordion: above 768px the panels are visible, so each header button
+// leaves the tab order and reports aria-expanded="true". Below 768px Bootstrap
+// keeps control and the button states follow the collapsed class.
+(function () {
+  var mq = window.matchMedia('(min-width: 768px)');
+  var toggles = document.querySelectorAll('#skills .accordion-button');
+  if (!toggles.length) return;
+
+  function syncSkillHeaders() {
+    toggles.forEach(function (button) {
+      button.tabIndex = mq.matches ? -1 : 0;
+      if (mq.matches) {
+        button.setAttribute('aria-expanded', 'true');
+        button.setAttribute('aria-disabled', 'true');
+      } else {
+        button.removeAttribute('aria-disabled');
+        button.setAttribute(
+          'aria-expanded',
+          button.classList.contains('collapsed') ? 'false' : 'true'
+        );
+      }
+    });
+  }
+
+  mq.addEventListener('change', syncSkillHeaders);
+  syncSkillHeaders();
+})();
+

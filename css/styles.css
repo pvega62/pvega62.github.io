@@ -1622,3 +1622,48 @@ html[dir="rtl"] .mobile-nav-icon {
 }
 
 
+
+/* Skills: one accordion, two presentations.
+   Below 768px the panels collapse as usual. Above it, d-md-block keeps every
+   panel visible, so the grid shows without depending on the toggle class. */
+@media (min-width: 768px) {
+  #skills .accordion-item {
+    border: 0;
+  }
+
+  #skills .accordion-button {
+    background: transparent;
+    box-shadow: none;
+    padding-left: 0;
+    font-size: 1.25rem;
+    pointer-events: none;
+  }
+
+  #skills .accordion-button::after {
+    display: none;
+  }
+
+  #skills .accordion-body {
+    padding: 0;
+  }
+
+  /* Five groups land as 2 + 2 + 1, with the last spanning both columns. */
+  #skills .accordion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 0.5rem;
+    align-items: start;
+  }
+
+  #skills .accordion-item:last-child {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  #skills .accordion-item:last-child .accordion-body ul {
+    display: inline-block;
+    text-align: left;
+  }
+}
+
