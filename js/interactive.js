@@ -837,3 +837,126 @@
   syncSkillHeaders();
 })();
 
+// Copy page as Markdown. Converts the <main> subtree in the browser so the
+// control works offline and adds no dependency. Skips the control itself, the
+// search cluster, and any script or style node.
+(function () {
+  var main = document.querySelector('main#main-content');
+  var actions = document.querySelector('.page-llm-actions');
+  if (!main || !actions) return;
+
+  var button = actions.querySelector('button');
+  var live = actions.querySelector('[role="status"]');
+  var labels = {
+    copy: button.getAttribute('data-label-copy') || button.textContent.trim(),
+    copied: button.getAttribute('data-label-copied') || 'Copied'
+  };
+
+  var SKIP = /^(script|style|noscript|nav|footer|svg|form|button)$/i;
+
+  function inline(node) {
+    var out = '';
+    node.childNodes.forEach(function (child) {
+      if (child.nodeType === Node.TEXT_NODE) {
+        out += child.textContent.replace(/\s+/g, ' ');
+        return;
+      }
+      if (child.nodeType !== Node.ELEMENT_NODE) return;
+      var tag = child.tagName.toLowerCase();
+      var inner = inline(child);
+      if (SKIP.test(tag)) return;
+      if (tag === 'strong' || tag === 'b') out += '**' + inner.trim() + '**';
+      else if (tag === 'em' || tag === 'i') out += '*' + inner.trim() + '*';
+      else if (tag === 'code') out += '`' + inner + '`';
+      else if (tag === 'a') out += '[' + inner.trim() + '](' + (child.getAttribute('href') || '') + ')';
+      else if (tag === 'br') out += '\n';
+      else out += inner;
+    });
+    return out;
+  }
+
+  function table(node) {
+    var lines = [];
+    Array.prototype.forEach.call(node.querySelectorAll('tr'), function (row, index) {
+      var cells = Array.prototype.map.call(row.querySelectorAll('th, td'), function (cell) {
+        return inline(cell).trim().replace(/\|/g, '\\|');
+      });
+      lines.push('| ' + cells.join(' | ') + ' |');
+      if (index === 0) lines.push('| ' + cells.map(function () { return '---'; }).join(' | ') + ' |');
+    });
+    return lines.join('\n');
+  }
+
+  function blocks(node, out) {
+    Array.prototype.forEach.call(node.children, function (child) {
+      var tag = child.tagName.toLowerCase();
+      if (SKIP.test(tag) || child.classList.contains('page-llm-actions')) return;
+      if (child.classList.contains('docsearch-container')) return;
+
+      if (/^h[1-4]$/.test(tag)) {
+        out.push(new Array(Number(tag[1]) + 1).join('#') + ' ' + inline(child).trim());
+      } else if (tag === 'p') {
+        var text = inline(child).trim();
+        if (text) out.push(text);
+      } else if (tag === 'ul' || tag === 'ol') {
+        Array.prototype.forEach.call(child.children, function (li, index) {
+          if (li.tagName.toLowerCase() !== 'li') return;
+          var marker = tag === 'ol' ? (index + 1) + '.' : '-';
+          out.push(marker + ' ' + inline(li).trim());
+        });
+      } else if (tag === 'pre') {
+        out.push('```\n' + child.textContent.trim() + '\n```');
+      } else if (tag === 'table') {
+        out.push(table(child));
+      } else if (tag === 'iframe') {
+        out.push('[Embedded sample: ' + (child.getAttribute('title') || 'sample') + ']');
+      } else if (tag === 'details') {
+        var summary = child.querySelector('summary');
+        if (summary) out.push('### ' + inline(summary).trim());
+        blocks(child, out);
+      } else if (tag === 'img') {
+        var alt = child.getAttribute('alt');
+        if (alt) out.push('![' + alt + '](' + (child.getAttribute('src') || '') + ')');
+      } else {
+        blocks(child, out);
+      }
+    });
+    return out;
+  }
+
+  function toMarkdown() {
+    return blocks(main, []).filter(Boolean).join('\n\n');
+  }
+
+  function restore() {
+    window.setTimeout(function () {
+      button.textContent = labels.copy;
+      if (live) live.textContent = '';
+    }, 2000);
+  }
+
+  button.addEventListener('click', function () {
+    var markdown = toMarkdown();
+    function done(ok) {
+      var text = ok ? labels.copied : (button.getAttribute('data-label-failed') || 'Copy failed');
+      button.textContent = text;
+      if (live) live.textContent = text;
+      restore();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(markdown).then(function () { done(true); }, function () { done(false); });
+      return;
+    }
+    var area = document.createElement('textarea');
+    area.value = markdown;
+    area.setAttribute('readonly', '');
+    area.style.position = 'absolute';
+    area.style.left = '-9999px';
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(area);
+    done(ok);
+  });
+})();

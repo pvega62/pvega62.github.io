@@ -1667,3 +1667,8 @@ html[dir="rtl"] .mobile-nav-icon {
   }
 }
 
+/* Copy page as Markdown */
+.page-llm-actions { display: flex; gap: .75rem; align-items: center; margin: 0 0 1.5rem; }
+
+.page-llm-actions button { font-size: .875rem; font-weight: 600; padding: .35rem .85rem; border: 1px solid #e8c47c; border-radius: .4rem; background: transparent; color: #e8c47c; transition: background-color .2s ease, color .2s ease; }
+.page-llm-actions button:hover, .page-llm-actions button:focus-visible { background: #e8c47c; color: #1f3850; outline: 2px solid #ffffff; outline-offset: 2px; }
