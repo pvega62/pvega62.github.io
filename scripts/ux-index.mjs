@@ -115,12 +115,12 @@ function sectionText(html, slug) {
 
 function stripIndex(html) {
   return html.replace(
-    /\n?<section id="project-index"[\s\S]*?<\/section>\n?/,
+    /\r?\n?<section id="project-index"[\s\S]*?<\/section>/,
     ""
   );
 }
 
-function buildIndex(html, locale) {
+function buildIndex(html, locale, eol = "\n") {
   const items = [];
   const texts = cardTexts(html);
   if (texts.length !== CARD_SLUGS.length) {
@@ -145,19 +145,23 @@ function buildIndex(html, locale) {
     ...items,
     `  </ul>`,
     `</section>`,
-  ].join("\n");
+  ].join(eol);
 }
 
 function transform(source, locale) {
+  const eol = source.includes("\r\n") ? "\r\n" : "\n";
   let html = stripIndex(source);
   html = addCardIds(html);
   html = normalizeSectionIds(html);
   html = addSectionIds(html);
   const close = html.indexOf("</h1>");
   if (close === -1) throw new Error("no </h1> found");
-  const at = close + "</h1>".length;
-  const index = buildIndex(html, locale);
-  return html.slice(0, at) + "\n" + index + html.slice(at);
+  let at = close + "</h1>".length;
+  // The copy control sits between the h1 and the index; keep it first.
+  const control = html.slice(at).match(/^\s*<div class="page-llm-actions">[\s\S]*?<\/div>/);
+  if (control) at += control[0].length;
+  const index = buildIndex(html, locale, eol);
+  return html.slice(0, at) + eol + index + html.slice(at);
 }
 
 const check = process.argv.includes("--check");
