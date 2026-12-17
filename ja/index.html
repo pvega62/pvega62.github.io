@@ -96,6 +96,13 @@
       transform: translateY(0);
     }
 
+    /* Developer & API Docs horizontal scroll container */
+    .dev-docs-scroll {
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 0.5rem 0.5rem 1rem;
+    }
+
     /* 3D Card Tilt Enhancement */
     .sample-card {
       transform-style: preserve-3d;
@@ -409,76 +416,116 @@
     <canvas class="particles-canvas" aria-hidden="true"></canvas>
     <div class="container">
       <h2 class="text-center text-white mb-5">主な作品</h2>
-      
-      <!-- Combined Row for all works -->
-      <div class="row g-4 justify-content-center">
-      
-        <!-- Blüdhaven Pets API card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/software/ja/docs/platform-api/reference"
-            aria-label="Blüdhaven Pets API を開く">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="Blüdhaven Pets API"
-                  src="https://pvega62.github.io/software/ja/docs/platform-api/reference"
-                  class="rounded" loading="lazy"></iframe>
+
+        <section id="developer-api-docs" class="mb-5" aria-labelledby="developer-api-docs-heading">
+          <h3 id="developer-api-docs-heading" class="text-center fw-bold text-white mb-3">開発者・API ドキュメント</h3>
+          <div class="dev-docs-scroll">
+          <div class="row g-4 flex-nowrap">
+            <!-- Blüdhaven Pets API -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/ja/docs/platform-api/reference"
+                aria-label="Blüdhaven Pets API を開く">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Blüdhaven Pets API"
+                      src="https://pvega62.github.io/software/ja/docs/platform-api/reference"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/ja/docs/platform-api/reference">Blüdhaven Pets API</a>
+                  </h3>
+                  <p class="card-text">
+                    OpenAPI 3.1 契約（JSON・YAML）に基づく14ページの API リファレンスです。Cloudflare Worker サンドボックス付き <strong>Scalar</strong> コンソールで表示します。HMAC-SHA256 のウェブフック検証、OAuth スコープ、エラー応答、ページネーション、レート制限、バージョニングを扱います。
+                  </p>
+                  <p class="card-text mb-0 small">
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/ja/docs/platform-api/intro">概要</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/ja/docs/platform-api/webhooks">ウェブフック</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/ja/docs/platform-api/errors">エラー</a>
+                  </p>
+                </div>
               </div>
-              <h3 class="card-title fw-bold text-black">Blüdhaven Pets API</h3>
-              <p class="card-text text-black">動物の受け入れ、健康診断、譲渡予約に向けた <strong>OpenAPI 3.1</strong> ドキュメントを執筆しました。スキーマ確認とライブ呼び出しテストができる対話型 <strong>Scalar</strong> リファレンスコンソールを構築しました。</p>
+            </div>
+
+            <!-- Stripe API: Webhooks & Errors -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/ja/docs/stripe-api/quickstart/handle-webhooks"
+                aria-label="Stripe API のウェブフック・エラー文書を開く">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Stripe API"
+                      src="https://pvega62.github.io/software/ja/docs/category/stripe-api"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/ja/docs/category/stripe-api">Stripe API：ウェブフック・エラー</a>
+                  </h3>
+                  <p class="card-text">
+                    21ページの手書き REST リファレンスです。署名検証、冪等な処理、エラー応答、リトライバックオフ、ページネーション、オブジェクト展開、バージョニングを、cURL 例と Mermaid シーケンス図で解説します。
+                  </p>
+                  <p class="card-text mb-0 small">
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/ja/docs/stripe-api/quickstart/handle-webhooks">ウェブフックを処理</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/ja/docs/stripe-api/concepts/errors">エラーとリトライ</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sui TypeScript SDK -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/ja/docs/category/sui-typescript-sdk-end-to-end"
+                aria-label="Sui TypeScript SDK の文書を開く">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Sui TypeScript SDK"
+                      src="https://pvega62.github.io/software/ja/docs/category/sui-typescript-sdk-end-to-end"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/ja/docs/category/sui-typescript-sdk-end-to-end">Sui TypeScript SDK</a>
+                  </h3>
+                  <p class="card-text">
+                    <strong>SuiClient</strong> のチュートリアル、概念、メソッドリファレンスは6ページです。devnet 設定、オブジェクトクエリ、ページネーション、エラー処理、トークン送金を実行可能な Node.js コード付きです。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ask Artie case study -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/ja/docs/artie-case-study"
+                aria-label="Ask Artie AI アシスタント事例を開く">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Ask Artie AI アシスタント事例"
+                      src="https://pvega62.github.io/software/ja/docs/artie-case-study"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/ja/docs/artie-case-study">Ask Artie AI アシスタント</a>
+                  </h3>
+                  <p class="card-text">
+                    本サイトに搭載した検索拡張型ドキュメントアシスタントのエンジニアリング事例です。対象読者ごとのルーティング、プロンプトのガードレール、OWASP LLM 制御、グラウンディング、障害モードを解説します。
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-
-        <!-- Sui TypeScript SDK エンドツーエンド card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/software/ja/docs/category/sui-typescript-sdk-end-to-end"
-            aria-label="Sui TypeScript SDK エンドツーエンドを開く">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="Sui TypeScript SDK エンドツーエンド"
-                  src="https://pvega62.github.io/software/ja/docs/category/sui-typescript-sdk-end-to-end"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">Sui TypeScript SDK エンドツーエンド</h3>
-              <p class="card-text text-black">Sui の TypeScript SDK 向けドキュメント一式を作成しました。ガイドとチュートリアルで、ブロックチェーン上のデータを読み書きする方法を解説しています。API リファレンスでは SuiClient のクエリを扱っています。</p>
-            </div>
           </div>
-        </div>
+          <p class="mt-4 mb-0 text-center">
+            <a class="link-light fw-bold" href="https://pvega62.github.io/software/ja/docs/intro">ソフトウェアドキュメントのサンプル一覧</a>
+          </p>
+        </section>
 
-        <!-- Stripe API card -->
-        <div class="col-md-4">
-          <div class="card text-center sample-card h-100" tabindex="0"
-            data-href="https://pvega62.github.io/software/ja/docs/category/stripe-api"
-            aria-label="Stripe API を開く">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="Stripe API"
-                  src="https://pvega62.github.io/software/ja/docs/category/stripe-api" class="rounded"
-                  loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">Stripe API</h3>
-              <p class="card-text text-black text-center"><strong>VS Code</strong> と <strong>Vale</strong> で <strong>REST API</strong> ドキュメントを <strong>Markdown</strong> で執筆しました。すべてのエンドポイントを <strong>Postman</strong> で検証しました。ドキュメントは <strong>GitHub Wiki</strong> で管理し、認証フローも文書化しました。開発者向けドキュメントの一連の流れを示すサンプルです。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- UX Writing Challenge card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/ux-writing/spec-banking-onboarding.pdf" aria-label="銀行アプリのオンボーディングフローのサンプルを開く">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="銀行アプリのオンボーディングフロー" src="/samples/ux-writing/spec-banking-onboarding.pdf"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">銀行アプリのオンボーディングフロー</h3>
-              <p class="card-text text-black">このサンプルは、金融アプリのオンボーディング全体を新規ユーザーに案内します。厳しい文字数制限の中で、自信のある明確でプロフェッショナルなトーンで信頼を築きます。</p>
-            </div>
-          </div>
-        </div>
-
+        <section id="hardware-manuals" class="mb-5" aria-labelledby="hardware-manuals-heading">
+          <h3 id="hardware-manuals-heading" class="text-center fw-bold text-white mb-3">ハードウェアマニュアル</h3>
+          <div class="row g-4 justify-content-center">
         <!-- Frost-Free Warming and Cooling Drawer card -->
         <div class="col-md-4">
           <div class="card h-100 text-center sample-card" tabindex="0"
@@ -513,23 +560,6 @@
           </div>
         </div>
 
-        <!-- Education in the Dominican Republic card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-            aria-label="ドミニカ共和国における教育の記事を開く">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="ドミニカ共和国における教育"
-                  src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">ドミニカ共和国における教育</h3>
-              <p class="card-text text-black">ドミニカ共和国の学校について記事を執筆しました。国連の開発目標を扱う連載の一本です。</p>
-            </div>
-          </div>
-        </div>
-
         <!-- Breast Milk Freezer User Manual card -->
         <div class="col-md-4">
           <div class="card h-100 text-center sample-card" tabindex="0"
@@ -546,58 +576,96 @@
             </div>
           </div>
         </div>
+          </div>
+        </section>
 
-        <!-- Recordkeeping card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/Recordkeeping/"
-            aria-label="Recordkeeping ドキュメントのサンプルを開く">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 320 180" role="img"
-                  aria-label="Recordkeeping site logo" class="rounded" dir="ltr" style="direction: ltr;">
-                  <defs>
-                    <style>
-                      @font-face {
-                        font-family: 'FantiqueFourr';
-                        src: url('/fonts/FantiqueFourr.woff') format('woff'),
-                          url('/fonts/FantiqueFourr.ttf') format('truetype');
-                      }
-                      .st0 {
-                        fill: #fff;
-                        font-family: 'FantiqueFourr';
-                        font-size: 56px;
-                        direction: ltr;
-                        unicode-bidi: isolate;
-                      }
-                      .st1 {
-                        fill: #1f3850;
-                        stroke: #1f3850;
-                        stroke-miterlimit: 10;
-                      }
-                    </style>
-                  </defs>
-                  <g id="Layer_1">
-                    <rect class="st1" x="-3.77" width="323.77" height="182.91" rx="5.54" ry="5.54" />
-                  </g>
-                  <g id="Layer_2">
-                    <text class="st0" transform="translate(5.17 98.13)" direction="ltr">
-                      <tspan x="0" y="0">Recordkeeping</tspan>
-                    </text>
-                  </g>
-                </svg>
+        <section id="writing-and-projects" class="mb-0" aria-labelledby="writing-and-projects-heading">
+          <h3 id="writing-and-projects-heading" class="text-center fw-bold text-white mb-3">UX ライティング、記事、Recordkeeping</h3>
+          <div class="row g-4 justify-content-center">
+            <!-- Banking onboarding card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-pdf="/samples/ux-writing/spec-banking-onboarding.pdf" aria-label="銀行アプリのオンボーディングフローのサンプルを開く">
+                <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="銀行アプリのオンボーディングフロー" src="/samples/ux-writing/spec-banking-onboarding.pdf"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">銀行アプリのオンボーディングフロー</h3>
+                  <p class="card-text text-black">このサンプルは、金融アプリのオンボーディング全体を新規ユーザーに案内します。厳しい文字数制限の中で、自信のある明確でプロフェッショナルなトーンで信頼を築きます。</p>
+                </div>
               </div>
-              <h3 class="card-title fw-bold text-black">Recordkeeping</h3>
-              <p class="card-text text-black">レコードコレクションを整理するサイトを制作しました。HTML、Bootstrap、JavaScript で構築しています。</p>
+            </div>
+
+            <!-- Education in the Dominican Republic card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                aria-label="ドミニカ共和国における教育の記事を開く">
+                <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="ドミニカ共和国における教育"
+                      src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">ドミニカ共和国における教育</h3>
+                  <p class="card-text text-black">ドミニカ共和国の学校について記事を執筆しました。国連の開発目標を扱う連載の一本です。</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recordkeeping card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/Recordkeeping/"
+                aria-label="Recordkeeping ドキュメントのサンプルを開く">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 320 180" role="img"
+                      aria-label="Recordkeeping site logo" class="rounded" dir="ltr" style="direction: ltr;">
+                      <!-- vale Direct.Ease = NO -->
+                      <!-- Inline CSS is not prose. -->
+                      <defs>
+                        <style>
+                          @font-face {
+                            font-family: 'FantiqueFourr';
+                            src: url('/fonts/FantiqueFourr.woff') format('woff'),
+                              url('/fonts/FantiqueFourr.ttf') format('truetype');
+                          }
+                          .st0 {
+                            fill: #fff;
+                            font-family: 'FantiqueFourr';
+                            font-size: 56px;
+                            direction: ltr;
+                            unicode-bidi: isolate;
+                          }
+                          .st1 {
+                            fill: #1f3850;
+                            stroke: #1f3850;
+                            stroke-miterlimit: 10;
+                          }
+                        </style>
+                      </defs>
+                      <!-- vale Direct.Ease = YES -->
+                      <g id="Layer_1">
+                        <rect class="st1" x="-3.77" width="323.77" height="182.91" rx="5.54" ry="5.54" />
+                      </g>
+                      <g id="Layer_2">
+                        <text class="st0" transform="translate(5.17 98.13)" direction="ltr">
+                          <tspan x="0" y="0">Recordkeeping</tspan>
+                        </text>
+                      </g>
+                    </svg>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">Recordkeeping</h3>
+                  <p class="card-text text-black">レコードコレクションを整理するサイトを制作しました。HTML、Bootstrap、JavaScript で構築しています。</p>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-
+        </section>
       </div>
-    </div>
-  </div>
-
-  </main>
+    </div></main>
 
   <footer>
     <p class="text-white text-center">&copy; 2026 Pedro Vega | HTML &bull; CSS &bull; JS &bull; GitHub Pages を使用して構築</p>

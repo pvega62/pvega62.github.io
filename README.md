@@ -31,7 +31,7 @@ The software portal runs on Docusaurus. Markdown sits in Git, Vale checks style 
 
 | Documentation set | Pages | What it covers |
 |:--|--:|:--|
-| **Automated job search with Sweepy** | 14 | Setup, YAML profiles, scoring rules, the command and configuration reference, developer reference, the MCP tool reference, and a scoring case study. |
+| **Automated job search with Sweepy** | 16 | Setup, YAML profiles, scoring rules, the command and configuration reference, developer reference, the MCP tool reference, and a scoring case study. |
 | **Blüdhaven Pets API** | 14 | An OpenAPI 3.1 reference for intake, licensing, veterinary clearances, and adoption holds. Includes a Scalar console that sends live requests or runs a browser demo. |
 | **Stripe API** | 21 | Payment Intents, Refunds, Balance, webhooks, idempotency, expansion, pagination, and test mode. |
 | **Sui TypeScript SDK, end to end** | 6 | `SuiClient` concepts, object queries, owned objects, and a transaction walkthrough. |
@@ -176,7 +176,7 @@ $env:PORT="8081"; node scripts/preview.mjs
 * **Production time.** Modular document templates cut production time by 40 percent.
 * **Global reach.** I translated 25+ technical guides and UI flows into Spanish and French. The portfolio now runs in 7 languages.
 * **Editorial automation.** Vale gates enforce active voice and a 25-word sentence cap in local and CI pipelines.
-* **Coverage.** I wrote API reference sets, SDK guides, hardware catalogs, and a product docs suite of 14 pages.
+* **Coverage.** I wrote API reference sets, SDK guides, hardware catalogs, and a product docs suite of 16 pages.
 
 ---
 

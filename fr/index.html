@@ -91,6 +91,13 @@
       transform: translateY(0);
     }
 
+    /* Developer & API Docs horizontal scroll container */
+    .dev-docs-scroll {
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 0.5rem 0.5rem 1rem;
+    }
+
     /* 3D Card Tilt Enhancement */
     .sample-card {
       transform-style: preserve-3d;
@@ -402,76 +409,116 @@
     <canvas class="particles-canvas" aria-hidden="true"></canvas>
     <div class="container">
       <h2 class="text-center text-white mb-5">Travaux sélectionnés</h2>
-      
-      <!-- Combined Row for all works -->
-      <div class="row g-4 justify-content-center">
-      
-        <!-- Blüdhaven Pets API card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/software/fr/docs/platform-api/reference"
-            aria-label="Ouvrir l'API Blüdhaven Pets">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="API Blüdhaven Pets"
-                  src="https://pvega62.github.io/software/fr/docs/platform-api/reference"
-                  class="rounded" loading="lazy"></iframe>
+
+        <section id="developer-api-docs" class="mb-5" aria-labelledby="developer-api-docs-heading">
+          <h3 id="developer-api-docs-heading" class="text-center fw-bold text-white mb-3">Documentation développeur et API</h3>
+          <div class="dev-docs-scroll">
+          <div class="row g-4 flex-nowrap">
+            <!-- Blüdhaven Pets API -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/fr/docs/platform-api/reference"
+                aria-label="Ouvrir API Blüdhaven Pets">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Blüdhaven Pets API"
+                      src="https://pvega62.github.io/software/fr/docs/platform-api/reference"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/fr/docs/platform-api/reference">Blüdhaven Pets API</a>
+                  </h3>
+                  <p class="card-text">
+                    Référence API de 14 pages fondée sur un contrat OpenAPI 3.1 (JSON et YAML), présentée dans une console <strong>Scalar</strong> avec un bac à sable Cloudflare Worker en direct. Couvre la vérification des webhooks HMAC-SHA256, les portées OAuth, les enveloppes d'erreur, la pagination, les limites de débit et le versionnage.
+                  </p>
+                  <p class="card-text mb-0 small">
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/fr/docs/platform-api/intro">Aperçu</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/fr/docs/platform-api/webhooks">Webhooks</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/fr/docs/platform-api/errors">Erreurs</a>
+                  </p>
+                </div>
               </div>
-              <h3 class="card-title fw-bold text-black">API Blüdhaven Pets</h3>
-              <p class="card-text text-black">J'ai rédigé la documentation <strong>OpenAPI 3.1</strong> pour l'admission des animaux, les bilans de santé et les réservations d'adoption. J'ai conçu une console de référence interactive avec <strong>Scalar</strong> pour inspecter les schémas et tester des appels en direct.</p>
+            </div>
+
+            <!-- Stripe API: Webhooks & Errors -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/fr/docs/stripe-api/quickstart/handle-webhooks"
+                aria-label="Ouvrir la documentation des webhooks et erreurs de Stripe">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Stripe API"
+                      src="https://pvega62.github.io/software/fr/docs/category/stripe-api"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/fr/docs/category/stripe-api">Stripe API : webhooks et erreurs</a>
+                  </h3>
+                  <p class="card-text">
+                    Référence REST rédigée à la main de 21 pages : vérification des signatures, exécution idempotente, enveloppes d'erreur, temporisation des nouvelles tentatives, pagination, expansion et versionnage, avec exemples cURL et diagrammes de séquence Mermaid.
+                  </p>
+                  <p class="card-text mb-0 small">
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/fr/docs/stripe-api/quickstart/handle-webhooks">Gérer les webhooks</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/fr/docs/stripe-api/concepts/errors">Erreurs et réessais</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sui TypeScript SDK -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/fr/docs/category/sui-typescript-sdk-end-to-end"
+                aria-label="Ouvrir la documentation Sui TypeScript SDK">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Sui TypeScript SDK"
+                      src="https://pvega62.github.io/software/fr/docs/category/sui-typescript-sdk-end-to-end"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/fr/docs/category/sui-typescript-sdk-end-to-end">Sui TypeScript SDK</a>
+                  </h3>
+                  <p class="card-text">
+                    Six pages de tutoriels, concepts et références de méthodes pour <strong>SuiClient</strong>. Couvre la configuration devnet, les requêtes d'objets, la pagination, la gestion des erreurs et les transferts de jetons avec du code Node.js exécutable.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ask Artie case study -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/fr/docs/artie-case-study"
+                aria-label="Ouvrir l'étude de cas Ask Artie">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Étude de cas Ask Artie"
+                      src="https://pvega62.github.io/software/fr/docs/artie-case-study"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/fr/docs/artie-case-study">Assistant IA Ask Artie</a>
+                  </h3>
+                  <p class="card-text">
+                    Étude de cas d'ingénierie sur l'assistant documentaire à génération augmentée par la recherche de ce site : routage par public, garde-fous de prompts, contrôles OWASP LLM, ancrage et défaillances.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-
-        <!-- SDK TypeScript Sui de bout en bout card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/software/fr/docs/category/sui-typescript-sdk-end-to-end"
-            aria-label="Ouvrir SDK TypeScript Sui de bout en bout">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="SDK TypeScript Sui de bout en bout"
-                  src="https://pvega62.github.io/software/fr/docs/category/sui-typescript-sdk-end-to-end"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">SDK TypeScript Sui de bout en bout</h3>
-              <p class="card-text text-black">J'ai rédigé un ensemble de documentation pour le SDK TypeScript de Sui. Un guide et un tutoriel montrent aux développeurs comment lire et écrire des données sur la chaîne. Les pages de référence d'API couvrent les requêtes SuiClient.</p>
-            </div>
           </div>
-        </div>
+          <p class="mt-4 mb-0 text-center">
+            <a class="link-light fw-bold" href="https://pvega62.github.io/software/fr/docs/intro">Parcourez les exemples de documentation logicielle</a>
+          </p>
+        </section>
 
-        <!-- Stripe API card -->
-        <div class="col-md-4">
-          <div class="card text-center sample-card h-100" tabindex="0"
-            data-href="https://pvega62.github.io/software/fr/docs/category/stripe-api"
-            aria-label="Ouvrir API Stripe">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="API Stripe"
-                  src="https://pvega62.github.io/software/fr/docs/category/stripe-api" class="rounded"
-                  loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">API Stripe</h3>
-              <p class="card-text text-black text-center">J'ai rédigé la documentation de l'<strong>API REST</strong> en <strong>Markdown</strong> avec <strong>VS Code</strong> et <strong>Vale</strong>. J'ai testé chaque endpoint dans <strong>Postman</strong>. J'ai conservé la documentation dans un <strong>Wiki GitHub</strong> et décrit le flux d'authentification. L'exemple illustre un workflow complet de documentation développeur.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- UX Writing Challenge card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/ux-writing/spec-banking-onboarding.pdf" aria-label="Ouvrir l'exemple de parcours d'intégration pour application bancaire">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="Parcours d'intégration pour application bancaire" src="/samples/ux-writing/spec-banking-onboarding.pdf"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">Parcours d'intégration pour application bancaire</h3>
-              <p class="card-text text-black">Cet exemple guide un nouvel utilisateur dans un parcours d'onboarding complet pour une application financière. La copie installe la confiance avec un ton assuré, clair et professionnel, sous des limites de caractères strictes.</p>
-            </div>
-          </div>
-        </div>
-
+        <section id="hardware-manuals" class="mb-5" aria-labelledby="hardware-manuals-heading">
+          <h3 id="hardware-manuals-heading" class="text-center fw-bold text-white mb-3">Manuels de matériel</h3>
+          <div class="row g-4 justify-content-center">
         <!-- Frost-Free Warming and Cooling Drawer card -->
         <div class="col-md-4">
           <div class="card h-100 text-center sample-card" tabindex="0"
@@ -506,23 +553,6 @@
           </div>
         </div>
 
-        <!-- Education in the Dominican Republic card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-            aria-label="Ouvrir Article : Éducation en République dominicaine">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="Éducation en République dominicaine"
-                  src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">Éducation en République dominicaine</h3>
-              <p class="card-text text-black">J'ai écrit un article sur les écoles en République dominicaine. Il fait partie d'une série sur les objectifs de développement de l'ONU.</p>
-            </div>
-          </div>
-        </div>
-
         <!-- Breast Milk Freezer User Manual card -->
         <div class="col-md-4">
           <div class="card h-100 text-center sample-card" tabindex="0"
@@ -539,57 +569,96 @@
             </div>
           </div>
         </div>
+          </div>
+        </section>
 
-        <!-- Recordkeeping card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/Recordkeeping/"
-            aria-label="Ouvrir l'échantillon de documentation Recordkeeping">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 320 180" role="img"
-                  aria-label="Recordkeeping site logo" class="rounded" dir="ltr" style="direction: ltr;">
-                  <defs>
-                    <style>
-                      @font-face {
-                        font-family: 'FantiqueFourr';
-                        src: url('/fonts/FantiqueFourr.woff') format('woff'),
-                          url('/fonts/FantiqueFourr.ttf') format('truetype');
-                      }
-                      .st0 {
-                        fill: #fff;
-                        font-family: 'FantiqueFourr';
-                        font-size: 56px;
-                        direction: ltr;
-                        unicode-bidi: isolate;
-                      }
-                      .st1 {
-                        fill: #1f3850;
-                        stroke: #1f3850;
-                        stroke-miterlimit: 10;
-                      }
-                    </style>
-                  </defs>
-                  <g id="Layer_1">
-                    <rect class="st1" x="-3.77" width="323.77" height="182.91" rx="5.54" ry="5.54" />
-                  </g>
-                  <g id="Layer_2">
-                    <text class="st0" transform="translate(5.17 98.13)" direction="ltr">
-                      <tspan x="0" y="0">Recordkeeping</tspan>
-                    </text>
-                  </g>
-                </svg>
+        <section id="writing-and-projects" class="mb-0" aria-labelledby="writing-and-projects-heading">
+          <h3 id="writing-and-projects-heading" class="text-center fw-bold text-white mb-3">Rédaction UX, articles et Recordkeeping</h3>
+          <div class="row g-4 justify-content-center">
+            <!-- Banking onboarding card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-pdf="/samples/ux-writing/spec-banking-onboarding.pdf" aria-label="Ouvrir l'exemple de parcours d'intégration pour application bancaire">
+                <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Parcours d'intégration pour application bancaire" src="/samples/ux-writing/spec-banking-onboarding.pdf"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">Parcours d'intégration pour application bancaire</h3>
+                  <p class="card-text text-black">Cet exemple guide un nouvel utilisateur dans un parcours d'onboarding complet pour une application financière. La copie installe la confiance avec un ton assuré, clair et professionnel, sous des limites de caractères strictes.</p>
+                </div>
               </div>
-              <h3 class="card-title fw-bold text-black">Recordkeeping</h3>
-              <p class="card-text text-black">J'ai créé un site pour cataloguer mes vinyles. Il repose sur HTML, Bootstrap et JavaScript.</p>
+            </div>
+
+            <!-- Education in the Dominican Republic card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                aria-label="Ouvrir Article : Éducation en République dominicaine">
+                <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Éducation en République dominicaine"
+                      src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">Éducation en République dominicaine</h3>
+                  <p class="card-text text-black">J'ai écrit un article sur les écoles en République dominicaine. Il fait partie d'une série sur les objectifs de développement de l'ONU.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recordkeeping card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/Recordkeeping/"
+                aria-label="Ouvrir l'échantillon de documentation Recordkeeping">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 320 180" role="img"
+                      aria-label="Recordkeeping site logo" class="rounded" dir="ltr" style="direction: ltr;">
+                      <!-- vale Direct.Ease = NO -->
+                      <!-- Inline CSS is not prose. -->
+                      <defs>
+                        <style>
+                          @font-face {
+                            font-family: 'FantiqueFourr';
+                            src: url('/fonts/FantiqueFourr.woff') format('woff'),
+                              url('/fonts/FantiqueFourr.ttf') format('truetype');
+                          }
+                          .st0 {
+                            fill: #fff;
+                            font-family: 'FantiqueFourr';
+                            font-size: 56px;
+                            direction: ltr;
+                            unicode-bidi: isolate;
+                          }
+                          .st1 {
+                            fill: #1f3850;
+                            stroke: #1f3850;
+                            stroke-miterlimit: 10;
+                          }
+                        </style>
+                      </defs>
+                      <!-- vale Direct.Ease = YES -->
+                      <g id="Layer_1">
+                        <rect class="st1" x="-3.77" width="323.77" height="182.91" rx="5.54" ry="5.54" />
+                      </g>
+                      <g id="Layer_2">
+                        <text class="st0" transform="translate(5.17 98.13)" direction="ltr">
+                          <tspan x="0" y="0">Recordkeeping</tspan>
+                        </text>
+                      </g>
+                    </svg>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">Recordkeeping</h3>
+                  <p class="card-text text-black">J'ai créé un site pour cataloguer mes vinyles. Il repose sur HTML, Bootstrap et JavaScript.</p>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-
+        </section>
       </div>
     </div>
-  </div>
-
   </main>
 
   <footer>

@@ -88,6 +88,13 @@
       transform: translateY(0);
     }
 
+    /* Developer & API Docs horizontal scroll container */
+    .dev-docs-scroll {
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 0.5rem 0.5rem 1rem;
+    }
+
     /* 3D Card Tilt Enhancement */
     .sample-card {
       transform-style: preserve-3d;
@@ -358,154 +365,260 @@
 </div>
 </div>
 <!-- Selected Works Section -->
-<div class="py-5 bg-custom-dark" id="selected-works">
-<canvas aria-hidden="true" class="particles-canvas"></canvas>
-<div class="container">
-<h2 class="text-center text-white mb-5">चयनित कार्य</h2>
-<!-- Combined Row for all works -->
-<div class="row g-4 justify-content-center">
-<!-- Blüdhaven Pets API card -->
-<div class="col-md-4">
-<div aria-label="Blüdhaven Pets API खोलें" class="card h-100 text-center sample-card" data-href="https://pvega62.github.io/software/hi/docs/platform-api/reference" tabindex="0">
-<div class="card-body text-center">
-<div class="ratio ratio-4x3 mb-3">
-<iframe class="rounded" loading="lazy" src="https://pvega62.github.io/software/hi/docs/platform-api/reference" title="Blüdhaven Pets API"></iframe>
-</div>
-<h3 class="card-title fw-bold text-black">Blüdhaven Pets API</h3>
-<p class="card-text text-black">पालतू पशु प्रवेश, स्वास्थ्य जांच और गोद लेने के होल्ड के लिए <strong>OpenAPI 3.1</strong> दस्तावेज़ लिखे। स्कीमा देखने और लाइव कॉल जांचने के लिए एक इंटरैक्टिव <strong>Scalar</strong> रेफ़रेंस कंसोल बनाया।</p>
-</div>
-</div>
-</div>
-<!-- Sui TypeScript SDK, शुरू से अंत तक card -->
-<div class="col-md-4">
-<div aria-label="Sui TypeScript SDK, शुरू से अंत तक खोलें" class="card h-100 text-center sample-card" data-href="https://pvega62.github.io/software/hi/docs/category/sui-typescript-sdk-end-to-end" tabindex="0">
-<div class="card-body text-center">
-<div class="ratio ratio-4x3 mb-3">
-<iframe class="rounded" loading="lazy" src="https://pvega62.github.io/software/hi/docs/category/sui-typescript-sdk-end-to-end" title="Sui TypeScript SDK, शुरू से अंत तक"></iframe>
-</div>
-<h3 class="card-title fw-bold text-black">Sui TypeScript SDK, शुरू से अंत तक</h3>
-<p class="card-text text-black">Sui TypeScript SDK के लिए दस्तावेज़ सेट बनाया। एक गाइड और एक ट्यूटोरियल डेवलपर्स को ब्लॉकचेन डेटा पढ़ना और लिखना सिखाते हैं। API संदर्भ पृष्ठ SuiClient क्वेरीज़ को कवर करते हैं।</p>
-</div>
-</div>
-</div>
-<!-- Stripe API card -->
-<div class="col-md-4">
-<div aria-label="Stripe API खोलें" class="card text-center sample-card h-100" data-href="https://pvega62.github.io/software/hi/docs/category/stripe-api" tabindex="0">
-<div class="card-body text-center">
-<div class="ratio ratio-4x3 mb-3">
-<iframe class="rounded" loading="lazy" src="https://pvega62.github.io/software/hi/docs/category/stripe-api" title="Stripe API"></iframe>
-</div>
-<h3 class="card-title fw-bold text-black">Stripe API</h3>
-<p class="card-text text-black text-center"><strong>VS Code</strong> और <strong>Vale</strong> के साथ <strong>Markdown</strong> में <strong>REST API</strong> दस्तावेज़ लिखे। <strong>Postman</strong> में हर एंडपॉइंट जाँचा। दस्तावेज़ <strong>GitHub Wiki</strong> में रखे और ऑथ फ़्लो का दस्तावेज़ीकरण किया। यह नमूना डेवलपर दस्तावेज़ीकरण का पूरा वर्कफ़्लो दिखाता है।</p>
-</div>
-</div>
-</div>
-<!-- UX Writing Challenge card -->
-<div class="col-md-4">
-<div aria-label="बैंकिंग ऐप ऑनबोर्डिंग फ्लो का नमूना खोलें" class="card h-100 text-center sample-card" data-pdf="samples/ux-writing/spec-banking-onboarding.pdf" tabindex="0">
-<div class="card-body text-center" data-bs-target="#pdfModal" data-bs-toggle="modal">
-<div class="ratio ratio-4x3 mb-3">
-<iframe class="rounded" loading="lazy" src="/samples/ux-writing/spec-banking-onboarding.pdf" title="बैंकिंग ऐप ऑनबोर्डिंग फ्लो"></iframe>
-</div>
-<h3 class="card-title fw-bold text-black">बैंकिंग ऐप ऑनबोर्डिंग फ्लो</h3>
-<p class="card-text text-black">यह नमूना नए उपयोगकर्ता को एक वित्तीय ऐप के पूरे ऑनबोर्डिंग फ़्लो से गुज़ारता है। कॉपी सख़्त अक्षर-सीमा में आत्मविश्वासी, स्पष्ट और पेशेवर लहजे से भरोसा बनाती है।</p>
-</div>
-</div>
-</div>
-<!-- Frost-Free Warming and Cooling Drawer card -->
-<div class="col-md-4">
-<div aria-label="Open Frost-Free Warming and Cooling Drawer sample" class="card h-100 text-center sample-card" data-pdf="samples/technical-writing/hardware/warming-and-cooling-drawer.pdf" tabindex="0">
-<div class="card-body text-center" data-bs-target="#pdfModal" data-bs-toggle="modal">
-<div class="ratio ratio-4x3 mb-3">
-<iframe class="rounded" loading="lazy" src="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf" title="Frost-Free Warming and Cooling Drawer"></iframe>
-</div>
-<h3 class="card-title fw-bold text-black">फ्रॉस्ट-फ्री वार्मिंग और कूलिंग ड्रॉअर</h3>
-<p class="card-text text-black">श्रेणी में पहले वार्मिंग और कूलिंग ड्रॉअर के लिए शून्य से एक तक का मैनुअल लिखा, कॉन्सेप्ट से लॉन्च तक। इसमें तापमान नियंत्रण, Sabbath मोड और सेटअप शामिल हैं।</p>
-</div>
-</div>
-</div>
-<!-- Vaccine Refrigerator User Manual card -->
-<div class="col-md-4">
-<div aria-label="Open Vaccine Refrigerator User Manual" class="card h-100 text-center sample-card" data-pdf="samples/technical-writing/hardware/vaccine-refrigerator-user-manual.pdf" tabindex="0">
-<div class="card-body text-center" data-bs-target="#pdfModal" data-bs-toggle="modal">
-<div class="ratio ratio-4x3 mb-3">
-<iframe class="rounded" loading="lazy" src="/samples/technical-writing/hardware/vaccine-refrigerator-user-manual.pdf" title="Vaccine Refrigerator User Manual"></iframe>
-</div>
-<h3 class="card-title fw-bold text-black">टीका रेफ्रिजरेटर उपयोगकर्ता मैनुअल</h3>
-<p class="card-text text-black">वैक्सीन रेफ्रिजरेटर के लिए मैनुअल लिखा। इसमें तापमान जाँच और अलार्म शामिल हैं। यह रोग नियंत्रण एवं रोकथाम केंद्र (CDC) के कोल्ड-स्टोरेज नियम भी समझाता है।</p>
-</div>
-</div>
-</div>
-<!-- Education in the Dominican Republic card -->
-<div class="col-md-4">
-<div aria-label="Open Education in the Dominican Republic article" class="card h-100 text-center sample-card" data-pdf="samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf" tabindex="0">
-<div class="card-body text-center" data-bs-target="#pdfModal" data-bs-toggle="modal">
-<div class="ratio ratio-4x3 mb-3">
-<iframe class="rounded" loading="lazy" src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf" title="Education in the Dominican Republic"></iframe>
-</div>
-<h3 class="card-title fw-bold text-black">डोमिनिकन गणराज्य में शिक्षा</h3>
-<p class="card-text text-black">डोमिनिकन गणराज्य के स्कूलों पर लेख लिखा। यह संयुक्त राष्ट्र विकास लक्ष्यों पर सिरीज़ का हिस्सा है।</p>
-</div>
-</div>
-</div>
-<!-- Breast Milk Freezer User Manual card -->
-<div class="col-md-4">
-<div aria-label="Open Breast Milk Freezer User Manual" class="card h-100 text-center sample-card" data-pdf="samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf" tabindex="0">
-<div class="card-body text-center" data-bs-target="#pdfModal" data-bs-toggle="modal">
-<div class="ratio ratio-4x3 mb-3">
-<iframe class="rounded" loading="lazy" src="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf" title="Breast Milk Freezer User Manual"></iframe>
-</div>
-<h3 class="card-title fw-bold text-black">स्तन के दूध के फ्रीजर के लिए उपयोगकर्ता मैनुअल</h3>
-<p class="card-text text-black">अस्पतालों में माँ के दूध को संग्रहित करने वाले फ़्रीज़र का मैनुअल लिखा। इसमें सुरक्षा, सेटअप और तापमान नियंत्रण शामिल हैं।</p>
-</div>
-</div>
-</div>
-<!-- Recordkeeping card -->
-<div class="col-md-4">
-<div aria-label="Open Recordkeeping documentation sample" class="card h-100 text-center sample-card" data-href="https://pvega62.github.io/Recordkeeping/" tabindex="0">
-<div class="card-body text-center">
-<div class="ratio ratio-4x3 mb-3">
-<svg aria-label="Recordkeeping site logo" class="rounded" dir="ltr" role="img" style="direction: ltr;" version="1.1" viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<style>
-                      @font-face {
-                        font-family: 'FantiqueFourr';
-                        src: url('/fonts/FantiqueFourr.woff') format('woff'),
-                          url('/fonts/FantiqueFourr.ttf') format('truetype');
-                      }
-                      .st0 {
-                        fill: #fff;
-                        font-family: 'FantiqueFourr';
-                        font-size: 56px;
-                        direction: ltr;
-                        unicode-bidi: isolate;
-                      }
-                      .st1 {
-                        fill: #1f3850;
-                        stroke: #1f3850;
-                        stroke-miterlimit: 10;
-                      }
-                    </style>
-</defs>
-<g id="Layer_1">
-<rect class="st1" height="182.91" rx="5.54" ry="5.54" width="323.77" x="-3.77"></rect>
-</g>
-<g id="Layer_2">
-<text class="st0" direction="ltr" transform="translate(5.17 98.13)">
-<tspan x="0" y="0">Recordkeeping</tspan>
-</text>
-</g>
-</svg>
-</div>
-<h3 class="card-title fw-bold text-black">रिकॉर्ड रखरखाव</h3>
-<p class="card-text text-black">अपने विनाइल रिकॉर्ड कैटलॉग करने के लिए साइट बनाई। इसमें HTML, Bootstrap और JavaScript का उपयोग हुआ है।</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</main>
+  <div id="selected-works" class="py-5 bg-custom-dark">
+    <canvas class="particles-canvas" aria-hidden="true"></canvas>
+    <div class="container">
+      <h2 class="text-center text-white mb-5">चयनित कार्य</h2>
+
+        <section id="developer-api-docs" class="mb-5" aria-labelledby="developer-api-docs-heading">
+          <h3 id="developer-api-docs-heading" class="text-center fw-bold text-white mb-3">डेवलपर और API दस्तावेज़</h3>
+          <div class="dev-docs-scroll">
+          <div class="row g-4 flex-nowrap">
+            <!-- Blüdhaven Pets API -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/hi/docs/platform-api/reference"
+                aria-label="Blüdhaven Pets API खोलें">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Blüdhaven Pets API"
+                      src="https://pvega62.github.io/software/hi/docs/platform-api/reference"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/hi/docs/platform-api/reference">Blüdhaven Pets API</a>
+                  </h3>
+                  <p class="card-text">
+                    OpenAPI 3.1 अनुबंध (JSON और YAML) से तैयार यह 14 पृष्ठों का API संदर्भ <strong>Scalar</strong> कंसोल में लाइव Cloudflare Worker सैंडबॉक्स के साथ उपलब्ध है। इसमें HMAC-SHA256 वेबहुक सत्यापन, OAuth स्कोप, त्रुटि ढाँचे, पेजिनेशन, रेट लिमिट और वर्ज़निंग शामिल हैं।
+                  </p>
+                  <p class="card-text mb-0 small">
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/hi/docs/platform-api/intro">अवलोकन</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/hi/docs/platform-api/webhooks">वेबहुक</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/hi/docs/platform-api/errors">त्रुटियाँ</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stripe API: Webhooks & Errors -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/hi/docs/stripe-api/quickstart/handle-webhooks"
+                aria-label="Stripe API वेबहुक और त्रुटि दस्तावेज़ खोलें">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Stripe API"
+                      src="https://pvega62.github.io/software/hi/docs/category/stripe-api"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/hi/docs/category/stripe-api">Stripe API: वेबहुक और त्रुटि</a>
+                  </h3>
+                  <p class="card-text">
+                    21 पृष्ठों का हस्तलिखित REST संदर्भ: सिग्नेचर सत्यापन, आइडेम्पोटेंट फ़लफ़िलमेंट, त्रुटि ढाँचे, रिट्राई बैकऑफ़, पेजिनेशन, एक्सपैंशन और वर्ज़निंग, साथ में cURL उदाहरण और Mermaid सीक्वेंस डायग्राम।
+                  </p>
+                  <p class="card-text mb-0 small">
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/hi/docs/stripe-api/quickstart/handle-webhooks">वेबहुक संभालें</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/hi/docs/stripe-api/concepts/errors">त्रुटियाँ और रिट्राई</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sui TypeScript SDK -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/hi/docs/category/sui-typescript-sdk-end-to-end"
+                aria-label="Sui TypeScript SDK दस्तावेज़ खोलें">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Sui TypeScript SDK"
+                      src="https://pvega62.github.io/software/hi/docs/category/sui-typescript-sdk-end-to-end"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/hi/docs/category/sui-typescript-sdk-end-to-end">Sui TypeScript SDK</a>
+                  </h3>
+                  <p class="card-text">
+                    <strong>SuiClient</strong> के ट्यूटोरियल, अवधारणाएँ और मेथड संदर्भ: छह पृष्ठों में devnet सेटअप, ऑब्जेक्ट क्वेरी, पेजिनेशन, त्रुटि प्रबंधन और चलाने योग्य Node.js कोड के साथ टोकन ट्रांसफ़र।
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ask Artie case study -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/hi/docs/artie-case-study"
+                aria-label="Ask Artie AI असिस्टेंट केस स्टडी खोलें">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Ask Artie AI असिस्टेंट केस स्टडी"
+                      src="https://pvega62.github.io/software/hi/docs/artie-case-study"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/hi/docs/artie-case-study">Ask Artie AI असिस्टेंट</a>
+                  </h3>
+                  <p class="card-text">
+                    इस साइट में शामिल रिट्रीवल-ऑगमेंटेड डॉक्स असिस्टेंट की इंजीनियरिंग केस स्टडी: दर्शक रूटिंग, प्रॉम्प्ट गार्डरेल, OWASP LLM नियंत्रण, ग्राउंडिंग और विफलता मोड।
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+          <p class="mt-4 mb-0 text-center">
+            <a class="link-light fw-bold" href="https://pvega62.github.io/software/hi/docs/intro">सभी सॉफ़्टवेयर दस्तावेज़ नमूने देखें</a>
+          </p>
+        </section>
+
+        <section id="hardware-manuals" class="mb-5" aria-labelledby="hardware-manuals-heading">
+          <h3 id="hardware-manuals-heading" class="text-center fw-bold text-white mb-3">हार्डवेयर गाइड</h3>
+          <div class="row g-4 justify-content-center">
+        <!-- Frost-Free Warming and Cooling Drawer card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf"
+            aria-label="फ्रॉस्ट-फ्री वार्मिंग और कूलिंग ड्रॉअर का नमूना खोलें">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="फ्रॉस्ट-फ्री वार्मिंग और कूलिंग ड्रॉअर"
+                  src="/samples/technical-writing/hardware/warming-and-cooling-drawer.pdf" class="rounded"
+                  loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">फ्रॉस्ट-फ्री वार्मिंग और कूलिंग ड्रॉअर</h3>
+              <p class="card-text text-black">श्रेणी में पहले वार्मिंग और कूलिंग ड्रॉअर के लिए शून्य से एक तक का मैनुअल लिखा, कॉन्सेप्ट से लॉन्च तक। इसमें तापमान नियंत्रण, Sabbath मोड और सेटअप शामिल हैं।</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vaccine Refrigerator User Manual card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/technical-writing/hardware/vaccine-refrigerator-user-manual.pdf"
+            aria-label="टीका रेफ्रिजरेटर उपयोगकर्ता मैनुअल खोलें">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="टीका रेफ्रिजरेटर उपयोगकर्ता मैनुअल"
+                  src="/samples/technical-writing/hardware/vaccine-refrigerator-user-manual.pdf" class="rounded"
+                  loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">टीका रेफ्रिजरेटर उपयोगकर्ता मैनुअल</h3>
+              <p class="card-text text-black">वैक्सीन रेफ्रिजरेटर के लिए मैनुअल लिखा। इसमें तापमान जाँच और अलार्म शामिल हैं। यह रोग नियंत्रण एवं रोकथाम केंद्र (CDC) के कोल्ड-स्टोरेज नियम भी समझाता है।</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breast Milk Freezer User Manual card -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center sample-card" tabindex="0"
+            data-pdf="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf"
+            aria-label="स्तन के दूध के फ्रीजर के लिए उपयोगकर्ता मैनुअल खोलें">
+            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+              <div class="ratio ratio-4x3 mb-3">
+                <iframe title="स्तन के दूध के फ्रीजर के लिए उपयोगकर्ता मैनुअल"
+                  src="/samples/technical-writing/hardware/breast-milk-freezer-user-manual.pdf" class="rounded"
+                  loading="lazy"></iframe>
+              </div>
+              <h3 class="card-title fw-bold text-black">स्तन के दूध के फ्रीजर के लिए उपयोगकर्ता मैनुअल</h3>
+              <p class="card-text text-black">अस्पतालों में माँ के दूध को संग्रहित करने वाले फ़्रीज़र का मैनुअल लिखा। इसमें सुरक्षा, सेटअप और तापमान नियंत्रण शामिल हैं।</p>
+            </div>
+          </div>
+        </div>
+          </div>
+        </section>
+
+        <section id="writing-and-projects" class="mb-0" aria-labelledby="writing-and-projects-heading">
+          <h3 id="writing-and-projects-heading" class="text-center fw-bold text-white mb-3">UX राइटिंग, लेख और Recordkeeping</h3>
+          <div class="row g-4 justify-content-center">
+            <!-- Banking onboarding card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-pdf="/samples/ux-writing/spec-banking-onboarding.pdf" aria-label="बैंकिंग ऐप ऑनबोर्डिंग फ्लो का नमूना खोलें">
+                <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="बैंकिंग ऐप ऑनबोर्डिंग फ्लो" src="/samples/ux-writing/spec-banking-onboarding.pdf"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">बैंकिंग ऐप ऑनबोर्डिंग फ्लो</h3>
+                  <p class="card-text text-black">यह नमूना नए उपयोगकर्ता को एक वित्तीय ऐप के पूरे ऑनबोर्डिंग फ़्लो से गुज़ारता है। कॉपी सख़्त अक्षर-सीमा में आत्मविश्वासी, स्पष्ट और पेशेवर लहजे से भरोसा बनाती है।</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Education in the Dominican Republic card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                aria-label="डोमिनिकन गणराज्य में शिक्षा का लेख खोलें">
+                <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="डोमिनिकन गणराज्य में शिक्षा"
+                      src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">डोमिनिकन गणराज्य में शिक्षा</h3>
+                  <p class="card-text text-black">डोमिनिकन गणराज्य के स्कूलों पर लेख लिखा। यह संयुक्त राष्ट्र विकास लक्ष्यों पर सिरीज़ का हिस्सा है।</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recordkeeping card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/Recordkeeping/"
+                aria-label="रिकॉर्डकीपिंग दस्तावेज़ीकरण का नमूना खोलें">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 320 180" role="img"
+                      aria-label="Recordkeeping site logo" class="rounded" dir="ltr" style="direction: ltr;">
+                      <!-- vale Direct.Ease = NO -->
+                      <!-- Inline CSS is not prose. -->
+                      <defs>
+                        <style>
+                          @font-face {
+                            font-family: 'FantiqueFourr';
+                            src: url('/fonts/FantiqueFourr.woff') format('woff'),
+                              url('/fonts/FantiqueFourr.ttf') format('truetype');
+                          }
+                          .st0 {
+                            fill: #fff;
+                            font-family: 'FantiqueFourr';
+                            font-size: 56px;
+                            direction: ltr;
+                            unicode-bidi: isolate;
+                          }
+                          .st1 {
+                            fill: #1f3850;
+                            stroke: #1f3850;
+                            stroke-miterlimit: 10;
+                          }
+                        </style>
+                      </defs>
+                      <!-- vale Direct.Ease = YES -->
+                      <g id="Layer_1">
+                        <rect class="st1" x="-3.77" width="323.77" height="182.91" rx="5.54" ry="5.54" />
+                      </g>
+                      <g id="Layer_2">
+                        <text class="st0" transform="translate(5.17 98.13)" direction="ltr">
+                          <tspan x="0" y="0">Recordkeeping</tspan>
+                        </text>
+                      </g>
+                    </svg>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">रिकॉर्ड रखरखाव</h3>
+                  <p class="card-text text-black">अपने विनाइल रिकॉर्ड कैटलॉग करने के लिए साइट बनाई। इसमें HTML, Bootstrap और JavaScript का उपयोग हुआ है।</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div></main>
 
   <footer>
 <p class="text-white text-center">© 2026 पेड्रो वेगा | HTML • CSS • JS • गिटहब पेजेज़ से निर्मित</p>

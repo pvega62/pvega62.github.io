@@ -91,6 +91,13 @@
       transform: translateY(0);
     }
 
+    /* Developer & API Docs horizontal scroll container */
+    .dev-docs-scroll {
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 0.5rem 0.5rem 1rem;
+    }
+
     /* 3D Card Tilt Enhancement */
     .sample-card {
       transform-style: preserve-3d;
@@ -404,76 +411,116 @@
     <canvas class="particles-canvas" aria-hidden="true"></canvas>
     <div class="container">
       <h2 class="text-center text-white mb-5">精选作品</h2>
-      
-      <!-- Combined Row for all works -->
-      <div class="row g-4 justify-content-center">
-      
-        <!-- Blüdhaven Pets API card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/software/zh/docs/platform-api/reference"
-            aria-label="打开 Blüdhaven Pets API">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="Blüdhaven Pets API"
-                  src="https://pvega62.github.io/software/zh/docs/platform-api/reference"
-                  class="rounded" loading="lazy"></iframe>
+
+        <section id="developer-api-docs" class="mb-5" aria-labelledby="developer-api-docs-heading">
+          <h3 id="developer-api-docs-heading" class="text-center fw-bold text-white mb-3">开发者与 API 文档</h3>
+          <div class="dev-docs-scroll">
+          <div class="row g-4 flex-nowrap">
+            <!-- Blüdhaven Pets API -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/zh/docs/platform-api/reference"
+                aria-label="打开 Blüdhaven Pets API">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Blüdhaven Pets API"
+                      src="https://pvega62.github.io/software/zh/docs/platform-api/reference"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/zh/docs/platform-api/reference">Blüdhaven Pets API</a>
+                  </h3>
+                  <p class="card-text">
+                    这份 14 页的 API 参考文档基于 OpenAPI 3.1 契约（JSON 与 YAML）构建，并在 <strong>Scalar</strong> 控制台中呈现，配有实时 Cloudflare Worker 沙箱。内容涵盖 HMAC-SHA256 Webhook 验证、OAuth 作用域、错误响应结构、分页、速率限制和版本管理。
+                  </p>
+                  <p class="card-text mb-0 small">
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/zh/docs/platform-api/intro">概述</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/zh/docs/platform-api/webhooks">Webhook</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/zh/docs/platform-api/errors">错误</a>
+                  </p>
+                </div>
               </div>
-              <h3 class="card-title fw-bold text-black">Blüdhaven Pets API</h3>
-              <p class="card-text text-black">为宠物收容、健康检查与领养暂留编写了 <strong>OpenAPI 3.1</strong> 文档，并搭建了交互式 <strong>Scalar</strong> 参考控制台，方便查看模式并测试实时请求。</p>
+            </div>
+
+            <!-- Stripe API: Webhooks & Errors -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/zh/docs/stripe-api/quickstart/handle-webhooks"
+                aria-label="打开 Stripe API 的 Webhook 与错误文档">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Stripe API"
+                      src="https://pvega62.github.io/software/zh/docs/category/stripe-api"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/zh/docs/category/stripe-api">Stripe API：Webhook 与错误</a>
+                  </h3>
+                  <p class="card-text">
+                    这份 21 页的 REST 参考文档由人工编写，涵盖签名验证、幂等履约、错误响应结构、重试退避、分页、对象展开和版本管理，并配有 cURL 示例与 Mermaid 时序图。
+                  </p>
+                  <p class="card-text mb-0 small">
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/zh/docs/stripe-api/quickstart/handle-webhooks">处理 Webhook</a>
+                    ·
+                    <a class="link-dark fw-bold" href="https://pvega62.github.io/software/zh/docs/stripe-api/concepts/errors">错误与重试</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sui TypeScript SDK -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/zh/docs/category/sui-typescript-sdk-end-to-end"
+                aria-label="打开 Sui TypeScript SDK 文档">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Sui TypeScript SDK"
+                      src="https://pvega62.github.io/software/zh/docs/category/sui-typescript-sdk-end-to-end"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/zh/docs/category/sui-typescript-sdk-end-to-end">Sui TypeScript SDK</a>
+                  </h3>
+                  <p class="card-text">
+                    包含六页教程、概念说明和方法参考，均围绕 <strong>SuiClient</strong> 展开。内容涵盖 devnet 配置、对象查询、分页、错误处理与代币转账，并提供可运行的 Node.js 代码。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ask Artie case study -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/software/zh/docs/artie-case-study"
+                aria-label="打开 Ask Artie AI 助手案例研究">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="Ask Artie AI 助手案例研究"
+                      src="https://pvega62.github.io/software/zh/docs/artie-case-study"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold">
+                    <a class="link-dark text-decoration-none" href="https://pvega62.github.io/software/zh/docs/artie-case-study">Ask Artie AI 助手</a>
+                  </h3>
+                  <p class="card-text">
+                    本工程案例研究介绍嵌入本站的检索增强文档助手，涵盖受众分流、提示词防护机制、OWASP LLM 控制措施、事实锚定和失效模式。
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-
-        <!-- Sui TypeScript SDK 端到端指南 card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/software/zh/docs/category/sui-typescript-sdk-end-to-end"
-            aria-label="打开 Sui TypeScript SDK 端到端指南">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="Sui TypeScript SDK 端到端指南"
-                  src="https://pvega62.github.io/software/zh/docs/category/sui-typescript-sdk-end-to-end"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">Sui TypeScript SDK 端到端指南</h3>
-              <p class="card-text text-black">为 Sui 的 TypeScript SDK 编写了一套文档。指南和教程演示开发者如何读写区块链数据，API 参考页覆盖 SuiClient 查询。</p>
-            </div>
           </div>
-        </div>
+          <p class="mt-4 mb-0 text-center">
+            <a class="link-light fw-bold" href="https://pvega62.github.io/software/zh/docs/intro">浏览全部软件文档示例</a>
+          </p>
+        </section>
 
-        <!-- Stripe API card -->
-        <div class="col-md-4">
-          <div class="card text-center sample-card h-100" tabindex="0"
-            data-href="https://pvega62.github.io/software/zh/docs/category/stripe-api"
-            aria-label="打开 Stripe API">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="Stripe API"
-                  src="https://pvega62.github.io/software/zh/docs/category/stripe-api" class="rounded"
-                  loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">Stripe API</h3>
-              <p class="card-text text-black text-center">用 <strong>VS Code</strong> 和 <strong>Vale</strong> 以 <strong>Markdown</strong> 编写 <strong>REST API</strong> 文档，在 <strong>Postman</strong> 中逐一验证接口，并将文档保存在 <strong>GitHub Wiki</strong> 中，同时说明认证流程。该样本展示了完整的开发者文档工作流。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- UX Writing Challenge card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/ux-writing/spec-banking-onboarding.pdf" aria-label="打开银行应用新用户引导流程样本">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="银行应用新用户引导流程" src="/samples/ux-writing/spec-banking-onboarding.pdf"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">银行应用新用户引导流程</h3>
-              <p class="card-text text-black">该样本带新用户走完金融应用的完整入门流程，文案在严格字数限制下以自信、清晰、专业的语气建立信任。</p>
-            </div>
-          </div>
-        </div>
-
+        <section id="hardware-manuals" class="mb-5" aria-labelledby="hardware-manuals-heading">
+          <h3 id="hardware-manuals-heading" class="text-center fw-bold text-white mb-3">硬件手册</h3>
+          <div class="row g-4 justify-content-center">
         <!-- Frost-Free Warming and Cooling Drawer card -->
         <div class="col-md-4">
           <div class="card h-100 text-center sample-card" tabindex="0"
@@ -508,23 +555,6 @@
           </div>
         </div>
 
-        <!-- Education in the Dominican Republic card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-            aria-label="打开多米尼加共和国教育文章">
-            <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
-              <div class="ratio ratio-4x3 mb-3">
-                <iframe title="多米尼加共和国的教育"
-                  src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
-                  class="rounded" loading="lazy"></iframe>
-              </div>
-              <h3 class="card-title fw-bold text-black">多米尼加共和国的教育</h3>
-              <p class="card-text text-black">撰写了关于多米尼加共和国学校的文章，属于联合国发展目标系列。</p>
-            </div>
-          </div>
-        </div>
-
         <!-- Breast Milk Freezer User Manual card -->
         <div class="col-md-4">
           <div class="card h-100 text-center sample-card" tabindex="0"
@@ -541,58 +571,96 @@
             </div>
           </div>
         </div>
+          </div>
+        </section>
 
-        <!-- Recordkeeping card -->
-        <div class="col-md-4">
-          <div class="card h-100 text-center sample-card" tabindex="0"
-            data-href="https://pvega62.github.io/Recordkeeping/"
-            aria-label="打开 Recordkeeping 文档样本">
-            <div class="card-body text-center">
-              <div class="ratio ratio-4x3 mb-3">
-                <svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 320 180" role="img"
-                  aria-label="Recordkeeping site logo" class="rounded" dir="ltr" style="direction: ltr;">
-                  <defs>
-                    <style>
-                      @font-face {
-                        font-family: 'FantiqueFourr';
-                        src: url('/fonts/FantiqueFourr.woff') format('woff'),
-                          url('/fonts/FantiqueFourr.ttf') format('truetype');
-                      }
-                      .st0 {
-                        fill: #fff;
-                        font-family: 'FantiqueFourr';
-                        font-size: 56px;
-                        direction: ltr;
-                        unicode-bidi: isolate;
-                      }
-                      .st1 {
-                        fill: #1f3850;
-                        stroke: #1f3850;
-                        stroke-miterlimit: 10;
-                      }
-                    </style>
-                  </defs>
-                  <g id="Layer_1">
-                    <rect class="st1" x="-3.77" width="323.77" height="182.91" rx="5.54" ry="5.54" />
-                  </g>
-                  <g id="Layer_2">
-                    <text class="st0" transform="translate(5.17 98.13)" direction="ltr">
-                      <tspan x="0" y="0">Recordkeeping</tspan>
-                    </text>
-                  </g>
-                </svg>
+        <section id="writing-and-projects" class="mb-0" aria-labelledby="writing-and-projects-heading">
+          <h3 id="writing-and-projects-heading" class="text-center fw-bold text-white mb-3">UX 写作、文章与 Recordkeeping</h3>
+          <div class="row g-4 justify-content-center">
+            <!-- Banking onboarding card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-pdf="/samples/ux-writing/spec-banking-onboarding.pdf" aria-label="打开银行应用新用户引导流程样本">
+                <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="银行应用新用户引导流程" src="/samples/ux-writing/spec-banking-onboarding.pdf"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">银行应用新用户引导流程</h3>
+                  <p class="card-text text-black">该样本带新用户走完金融应用的完整入门流程，文案在严格字数限制下以自信、清晰、专业的语气建立信任。</p>
+                </div>
               </div>
-              <h3 class="card-title fw-bold text-black">Recordkeeping</h3>
-              <p class="card-text text-black">搭建了一个整理黑胶唱片收藏的网站，使用 HTML、Bootstrap 和 JavaScript。</p>
+            </div>
+
+            <!-- Education in the Dominican Republic card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-pdf="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                aria-label="打开多米尼加共和国教育文章">
+                <div class="card-body text-center" data-bs-toggle="modal" data-bs-target="#pdfModal">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <iframe title="多米尼加共和国的教育"
+                      src="/samples/articles-and-essays/education-in-the-dominican-republic-the-borgen-project.pdf"
+                      class="rounded" loading="lazy"></iframe>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">多米尼加共和国的教育</h3>
+                  <p class="card-text text-black">撰写了关于多米尼加共和国学校的文章，属于联合国发展目标系列。</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recordkeeping card -->
+            <div class="col-md-4">
+              <div class="card h-100 text-center sample-card" tabindex="0"
+                data-href="https://pvega62.github.io/Recordkeeping/"
+                aria-label="打开 Recordkeeping 文档样本">
+                <div class="card-body text-center">
+                  <div class="ratio ratio-4x3 mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 320 180" role="img"
+                      aria-label="Recordkeeping site logo" class="rounded" dir="ltr" style="direction: ltr;">
+                      <!-- vale Direct.Ease = NO -->
+                      <!-- Inline CSS is not prose. -->
+                      <defs>
+                        <style>
+                          @font-face {
+                            font-family: 'FantiqueFourr';
+                            src: url('/fonts/FantiqueFourr.woff') format('woff'),
+                              url('/fonts/FantiqueFourr.ttf') format('truetype');
+                          }
+                          .st0 {
+                            fill: #fff;
+                            font-family: 'FantiqueFourr';
+                            font-size: 56px;
+                            direction: ltr;
+                            unicode-bidi: isolate;
+                          }
+                          .st1 {
+                            fill: #1f3850;
+                            stroke: #1f3850;
+                            stroke-miterlimit: 10;
+                          }
+                        </style>
+                      </defs>
+                      <!-- vale Direct.Ease = YES -->
+                      <g id="Layer_1">
+                        <rect class="st1" x="-3.77" width="323.77" height="182.91" rx="5.54" ry="5.54" />
+                      </g>
+                      <g id="Layer_2">
+                        <text class="st0" transform="translate(5.17 98.13)" direction="ltr">
+                          <tspan x="0" y="0">Recordkeeping</tspan>
+                        </text>
+                      </g>
+                    </svg>
+                  </div>
+                  <h3 class="card-title fw-bold text-black">Recordkeeping</h3>
+                  <p class="card-text text-black">搭建了一个整理黑胶唱片收藏的网站，使用 HTML、Bootstrap 和 JavaScript。</p>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-
+        </section>
       </div>
-    </div>
-  </div>
-
-  </main>
+    </div></main>
 
   <footer>
     <p class="text-white text-center">&copy; 2026 佩德罗·维加 | 基于 HTML &bull; CSS &bull; JS &bull; GitHub Pages 构建</p>
