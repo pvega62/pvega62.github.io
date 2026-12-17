@@ -267,6 +267,20 @@ body {
   /* darker gray (approx #495057) */
 }
 
+/* Inline links inside the Sweepy card match the surrounding <strong> text color */
+.inno-text .text-secondary a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.inno-text .text-secondary a:hover,
+.inno-text .text-secondary a:focus {
+  color: inherit;
+  text-decoration-thickness: 2px;
+}
+
 .bg-custom-dark {
   background-color: #1f3850 !important;
   /* Establish a stacking context so the animated particles canvas
